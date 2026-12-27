@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jamsheed Jaleel, app and web developer</title>
+<meta name="claude:search" content="Portfolio website of a freelance app and web developer from Kannur, Kerala. Visitors see client projects, try a small page-editing demo and compose a WhatsApp enquiry. The art is handloom cloth that weaves itself on scroll, with a yarn and shuttle travelling down the page, in crimson, peacock, yellow and pink.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Freelance developer building and launching mobile apps, websites and backends, with or without a finished design.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#ab0f3a;--deep:#2b0614;--pea:#004f57;--sun:#ffc42e;--pink:#ffc4d1;
+--bg:light-dark(#fff,#21060f);--ink:light-dark(#2b0614,#ffeef2);--soft:light-dark(#ffd9e1,#3b0c1c);--line:light-dark(#2b061433,#ffeef233)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Anek Latin","Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2{font-weight:750;font-stretch:112%;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,60px)}h3{font-size:25px;font-weight:700;line-height:1.15}
+p{max-width:62ch;text-wrap:pretty}a{color:inherit;text-underline-offset:.2em}
+canvas{display:block;width:100%}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 24px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;font:650 17px/1.2 "Anek Latin","Trebuchet MS",sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--sun);border-color:var(--sun);color:var(--deep)}
+.btn:hover{text-decoration:underline}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+body{position:relative}.in,.lead,nav{position:relative;z-index:2}
+#yarn{position:absolute;left:0;top:0;z-index:1;pointer-events:none;overflow:visible;--y:light-dark(#ab0f3a,#f0668a)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;padding:14px max(5vw,18px);font-weight:600}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav div{display:flex;gap:24px}
+nav{align-items:center}
+nav .name{font-size:clamp(28px,2.7vw,36px);font-weight:800;font-stretch:112%;line-height:1.1;letter-spacing:-.025em}
+nav .name:hover{text-decoration:none}
+.lead{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px 6vw;align-items:end;padding:clamp(28px,4vw,56px) max(5vw,18px) clamp(32px,4vw,52px)}
+h1{font-size:clamp(39px,6.3vw,84px)}
+.lead p{font-size:19px;margin-bottom:22px}
+#loom{height:clamp(300px,42vw,540px);touch-action:pan-y}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}nav div{gap:18px}}
+</style>
+<header class="hero" id="top">
+  <nav aria-label="Main"><a class="name" href="#top">Jamsheed Jaleel</a><div><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
+  <div class="lead">
+    <h1>Bring me an idea. I'll build it and launch it.</h1>
+    <div><p>I'm a freelance developer from Kannur, Kerala. I build mobile apps, websites and the systems behind them.</p>
+    <div class="row"><a class="btn main" href="https://wa.me/917736285468">Message me on WhatsApp</a><a class="btn" href="#work">See my work</a></div></div>
+  </div>
+  <canvas id="loom" role="img" aria-label="A handloom weaving a peacock-coloured cloth with a phone, palm, dhow, mountain, car and house"></canvas>
+</header>
+
+<main>
+<style>
+.homi{background:var(--sun);color:var(--deep)}
+.homi .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.homi canvas{aspect-ratio:64/68}
+.homi h2+p{font-size:20px;margin:18px 0 16px}
+.homi ul{margin:26px 0 18px;border-top:2px solid}
+.homi li{padding:11px 0;border-bottom:1px solid #2b061444;font-size:19px;font-weight:650}
+.homi .tech{margin-bottom:26px}.homi figure .btn{margin-top:16px}
+.homi .row .btn:first-child{background:var(--deep);color:#fff;border-color:var(--deep)}
+@media(max-width:860px){.homi .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band homi" id="work"><div class="in">
+  <figure><canvas data-cloth="homi" id="homi" role="img" aria-label="Woven panel of a phone showing a house, between palm trees"></canvas><button class="btn" id="turn" type="button">Turn the cloth over</button></figure>
+  <div>
+    <h2>Homi, a property app for Kerala</h2>
+    <p>People use Homi to find land, houses, shops and stays, then contact the owner directly without a broker.</p>
+    <p>I took it from idea to launch on my own for a client: the look, the app, the system behind it, and the release on both app stores.</p>
+    <ul>
+      <li>Search by place, and by buy, rent or lease</li>
+      <li>Reach owners directly from the app</li>
+      <li>Ask the built-in AI assistant for help</li>
+    </ul>
+    <p class="tech">Built with React Native and NestJS.</p>
+    <div class="row"><a class="btn" href="https://apps.apple.com/in/app/homi-property-finder/id6790275964">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.jamshiiie.homiholdings">Google Play</a><a class="btn" href="https://homiholdings.com">Website</a></div>
+  </div>
+</div></section>
+
+<style>
+.nh canvas{aspect-ratio:120/44}
+.nh .txt{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 6vw;padding-top:36px}
+.nh p+p{margin:14px 0 22px}
+@media(max-width:760px){.nh .txt{grid-template-columns:minmax(0,1fr)}.nh canvas{aspect-ratio:60/44}}
+</style>
+<section class="band nh"><div class="in">
+  <canvas data-cloth="nh" role="img" aria-label="Woven panel of a dhow sailing past the Dubai skyline"></canvas>
+  <div class="txt"><h2>New Horizon, a tour company in Dubai</h2>
+  <div><p>A website for browsing desert safaris, cruises, city tours and holiday packages, with a cart for booking online.</p>
+  <p>I built the complete frontend in Next.js, turning the Figma design into every page of the site.</p>
+  <a class="btn" href="https://nhttdubai.com">Visit nhttdubai.com</a></div></div>
+</div></section>
+
+<style>
+.mtf{background:var(--soft)}
+.mtf .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px clamp(32px,6vw,88px);align-items:center}
+.mtf p{margin-top:18px}.mtf .btn{margin-top:26px}
+.demo{background:#fff;color:var(--deep);border:2px solid var(--deep);border-radius:10px;overflow:hidden}
+.demo>p{margin:0;max-width:none;padding:12px 16px;background:var(--deep);color:#fff;font-size:15px}
+#blocks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid #2b061433}
+#blocks li:last-child{border:0}
+#blocks .mv{display:flex;gap:6px}
+#blocks button{min-width:44px;min-height:44px;border:1.5px solid var(--deep);border-radius:6px;background:#fff;color:var(--deep);font:600 15px "Anek Latin",sans-serif;cursor:pointer}
+#blocks button:disabled{opacity:.3;cursor:default}
+#blocks input{width:100%;min-height:48px;border:1.5px dashed #2b061488;border-radius:6px;padding:4px 10px;font:700 22px "Anek Latin",sans-serif;color:inherit;background:#fff}
+#blocks canvas{aspect-ratio:60/24;margin-bottom:8px}
+#blocks .fake{display:block;background:var(--pea);color:#fff;border-radius:6px;padding:12px 16px;font-weight:650;text-align:center}
+@media(max-width:860px){.mtf .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band mtf"><div class="in">
+  <div><h2>MTF Finance, a lender in New Zealand</h2>
+  <p>On this site, the client's own team can change the pages without touching the code.</p>
+  <p>As part of a company team, I worked on integrating Builder.io into the site's code. It lets them reorder components, rewrite text and replace images.</p>
+  <a class="btn" href="https://www.mtf.co.nz/">Visit mtf.co.nz</a></div>
+  <div class="demo"><p>Try the idea: edit this sample page. It's a small demo, not MTF's site.</p><ul id="blocks"></ul></div>
+</div></section>
+
+<style>
+.more ul{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(20px,3vw,44px)}
+.more canvas{aspect-ratio:1;margin-bottom:20px}.more li p{margin-top:8px}
+@media(max-width:760px){.more ul{grid-template-columns:minmax(0,1fr)}.more li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px}.more canvas{margin:0}}
+</style>
+<section class="band more"><div class="in"><h2>More things I've worked on</h2>
+<ul>
+<li><canvas data-cloth="ticket" aria-hidden="true"></canvas><div><h3>Agantia</h3><p>A platform travel agencies use to run bookings, tickets and invoices. I worked across the frontend and backend, including online payments.</p></div></li>
+<li><canvas data-cloth="cal" aria-hidden="true"></canvas><div><h3>Alberts NZ</h3><p>Room booking for visitors and company staff. I worked on version 2, with availability that refreshes by itself on the tablets used onsite.</p></div></li>
+<li><canvas data-cloth="chat" aria-hidden="true"></canvas><div><h3>InterviewPilot</h3><p>My own AI tool for interview practice. It uses Google Gemini to write questions and answers for the role you're applying for.</p></div></li>
+</ul></div></section>
+
+<style>
+.serv{background:var(--pea);color:#fff}
+.serv ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,6vw,88px);margin:44px 0 60px}
+.serv h3{font-size:clamp(25px,3vw,34px);color:var(--sun);margin-bottom:8px}
+.des{background:var(--pink);color:var(--deep);padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px 5vw}
+.des h3{color:inherit;margin:0}.des p+p{margin-top:12px}
+@media(max-width:700px){.serv ul,.des{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band serv" id="services"><div class="in"><h2>What I can build for you</h2>
+<ul>
+<li><h3>Mobile apps</h3><p>One React Native codebase for iPhone and Android, taken all the way through to the App Store and Google Play.</p></li>
+<li><h3>Websites</h3><p>Responsive sites in Next.js, Angular or Nuxt. If you want to edit pages yourself, I can set that up too.</p></li>
+<li><h3>Bookings and payments</h3><p>Time slots, tickets, invoices, payment links and gateways such as Stripe and CCAvenue.</p></li>
+<li><h3>Backends and APIs</h3><p>The part your users never see: accounts, data, maps, messages and AI features, built to stay fast and secure.</p></li>
+</ul>
+<div class="des"><h3>Start with a design, or without one</h3><div><p><strong>You have a design.</strong> I build it faithfully for phones, tablets and desktops, as I did for New Horizon.</p><p><strong>You only have an idea.</strong> I skip the Figma mockups and shape the look in the working product, as I did for Homi. You review real screens you can tap.</p></div></div>
+</div></section>
+</main>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px clamp(32px,6vw,88px)}
+.contact .in>div>p{margin:18px 0}
+.contact dl{margin-top:30px}.contact dt{font-weight:700}.contact dd{margin-bottom:14px;font-size:19px;overflow-wrap:anywhere}
+.contact dd a{display:inline-block;padding:6px 0}
+form{background:#fff;color:var(--deep);padding:clamp(20px,3vw,36px);border-radius:10px}
+fieldset{border:0;padding:0;margin:0 0 24px}legend{font-weight:700;font-size:19px;padding:0;margin-bottom:10px}
+.opt{display:flex;flex-wrap:wrap;gap:8px}
+.opt label{position:relative;display:flex;align-items:center;min-height:44px;padding:6px 16px;border:1.5px solid var(--deep);border-radius:6px;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt label:has(:checked){background:var(--pea);border-color:var(--pea);color:#fff}
+.opt label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+#msg{background:var(--pink);padding:16px 18px;margin-bottom:18px;max-width:none}
+#wa{position:relative}#wa::before{content:'';position:absolute;right:100%;top:50%;width:clamp(20px,3vw,36px);height:3px;margin-top:-1px;background:var(--sun)}
+#say{min-height:1.6em;margin-top:10px;font-size:15px}
+footer{background:var(--red);color:#fff}footer canvas{aspect-ratio:auto;height:96px}
+footer p{padding:0 max(5vw,18px) 24px;max-width:none}
+@media(max-width:860px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="in">
+  <div><h2>Tell me what you want to build</h2>
+  <p>I take on freelance projects from anywhere, alongside my work as a backend developer in Bangalore.</p>
+  <dl><dt>WhatsApp and phone</dt><dd><a href="https://wa.me/917736285468">+91 77362 85468</a></dd><dt>Email</dt><dd><a href="mailto:jamsheedjaleel03@gmail.com">jamsheedjaleel03@gmail.com</a></dd><dt>GitHub</dt><dd><a href="https://github.com/jamshiee">github.com/jamshiee</a></dd></dl></div>
+  <form id="ask">
+    <fieldset><legend>I need</legend><div class="opt" id="needs"></div></fieldset>
+    <fieldset><legend>The design is</legend><div class="opt" id="designs"></div></fieldset>
+    <fieldset hidden><legend>It's for</legend><div class="opt" id="bases"></div></fieldset>
+    <p id="msg" aria-live="polite"></p>
+    <div class="row"><a class="btn main" id="wa" href="https://wa.me/917736285468">Open in WhatsApp</a><button class="btn" id="copy" type="button">Copy message</button></div>
+    <p id="say" role="status"></p>
+  </form>
+</div></section>
+<svg id="yarn" aria-hidden="true"><defs><linearGradient id="dye" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0"></linearGradient></defs><path id="strand" fill="none" stroke="url(#dye)" stroke-width="3" stroke-linecap="round"/><g id="boat"><path d="M-27 0Q0-10 27 0Q0 10-27 0Z" fill="#fff6f3" stroke="#2b0614" stroke-width="2"/><ellipse rx="13" ry="3" fill="#2b0614"/></g></svg>
+<footer><canvas id="hem" aria-hidden="true"></canvas><p>Jamsheed Jaleel, Kannur, Kerala</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const C={red:'#ab0f3a',wine:'#7d0829',deep:'#2b0614',pea:'#00636c',peaD:'#003f46',sun:'#ffc42e',pink:'#ffc4d1',white:'#fff6f3',rose:'#f0668a'};
+/* Each motif is a weaving chart: # and o are two yarn colours, . is ground */
+const M={
+phone:`#########
+#ooooooo#
+#ooo#ooo#
+#oo###oo#
+#o#####o#
+#o#####o#
+#o##o##o#
+#ooooooo#
+#o#####o#
+#ooooooo#
+#o####oo#
+#ooooooo#
+#########`,
+house:`.......#.......
+......###......
+.....#####.....
+....#######....
+...#########...
+..###########..
+.#############.
+...#########...
+...#oo#oo###...
+...#oo#oo#o#...
+...#######o#...
+...#######o#...`,
+palm:`...##...##...
+.####.#.####.
+##..#####..##
+#..#######..#
+..##..#..##..
+..#...#...#..
+.#....#....#.
+......#......
+.....##......
+.....##......
+.....#.......
+....##.......
+...#####.....`,
+dhow:`........#........
+.......o#........
+......oo#o.......
+.....ooo#oo......
+....oooo#ooo.....
+...ooooo#oooo....
+..oooooo#ooooo...
+........#........
+#.......#......##
+################.
+.##############..
+..###########....
+.................
+oo..oo..oo..oo..o`,
+city:`.......#.......
+.......#.......
+.......#.......
+......###......
+......###......
+..#...###......
+..#...###..##..
+.###..###..##..
+.###.#####.##..
+.#o#.#####.###.
+.###.##o##.#o#.
+.#o#.#####.###.
+.###o##o##o#o#.
+###############`,
+car:`.....#######.....
+....#ooo#oo##....
+...#oooo#ooo##...
+.###############.
+#################
+#o#############o#
+#################
+..ooo.......ooo..
+...o.........o...`,
+peak:`.........o.........
+........ooo........
+.......ooooo...o...
+......##ooo##.ooo..
+.....####o#####o##.
+....##############.
+...################
+..#################
+.##################
+###################`,
+bed:`#............
+#............
+#.oo.........
+#.oooo#######
+#############
+#############
+#...........#`,
+ticket:`#################
+#ooooooooo#ooooo#
+#o#######o#o###o#
+#ooooooooooooooo#
+.#oooooooo#oooo#.
+.#o#####oooo##o#.
+.#oooooooo#oooo#.
+#ooooooooooooooo#
+#o####oooo#o###o#
+#ooooooooo#ooooo#
+#################`,
+cal:`..##.....##..
+#############
+#############
+#ooooooooooo#
+#o##o##o##oo#
+#ooooooooooo#
+#o##o##o##oo#
+#ooooooooooo#
+#o##o##ooooo#
+#ooooooooooo#
+#############`,
+chat:`.###########.
+#############
+#############
+##oo##oo##oo#
+##oo##oo##oo#
+#############
+.###########.
+...###.......
+...##........
+...#.........`};
+for(const k in M)M[k]=M[k].split('\n');
+const put=(g,cols,name,x,y,s,a,b)=>M[name].forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch!=='.')for(let v=0;v<s;v++)for(let u=0;u<s;u++){const X=x+i*s+u,Y=y+j*s+v;if(X>=0&&X<cols&&g[Y])g[Y][X]=ch==='#'?a:b}}));
+const grid=(c,r,f)=>Array.from({length:r},()=>Array(c).fill(f));
+const stripe=(g,y,col,dash)=>{if(g[y])for(let x=0;x<g[y].length;x++)if(!dash||x%4<2)g[y][x]=col};
+const edge=(g,a,b)=>{const n=g.length;stripe(g,1,a);stripe(g,2,b,1);stripe(g,3,a);stripe(g,n-2,a);stripe(g,n-3,b,1);stripe(g,n-4,a)};
+/* Draw one row of weft: staggered stitches with a lit top edge */
+const weft=(x,g,j,c,base)=>{const y=j*c;x.fillStyle=base;x.fillRect(0,y,g[j].length*c+1,c+1);
+  g[j].forEach((k,i)=>{const o=(i%2)*c*.2;x.fillStyle=k;x.fillRect(i*c+c*.06,y+o,c*.88,c*.84);x.fillStyle='#ffffff2b';x.fillRect(i*c+c*.06,y+o,c*.88,Math.max(.6,c*.14))})};
+const size=(cv)=>{const d=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;cv.width=w*d;cv.height=h*d;const x=cv.getContext('2d');x.scale(d,d);return[x,w,h]};
+
+const cloths={
+homi:{cols:64,bg:C.red,base:C.wine,mk(g,n){put(g,n,'phone',14,8,4,C.deep,C.white);put(g,n,'palm',0,9,1,C.pink,C.pink);put(g,n,'palm',51,9,1,C.pink,C.pink);put(g,n,'house',-1,29,1,C.sun,C.deep);put(g,n,'house',50,29,1,C.sun,C.deep);put(g,n,'palm',0,46,1,C.pink,C.pink);put(g,n,'palm',51,46,1,C.pink,C.pink);
+  for(let y=14;y<40;y++)for(let x=20;x<44;x++)if(g[y][x]===C.deep)g[y][x]=C.red;edge(g,C.sun,C.white)}},
+nh:{cols:120,bg:C.pea,base:C.peaD,mk(g,n){const w=n<90;put(g,n,'dhow',w?1:12,11,w?1:2,C.sun,C.white);put(g,n,'city',w?27:58,w?7:9,2,C.pink,C.pea);if(!w)put(g,n,'palm',93,11,2,C.rose,C.rose);if(w)put(g,n,'palm',4,27,1,C.white,C.white);edge(g,C.sun,C.white)}},
+homiBack:{cols:64,bg:C.pea,base:C.peaD,mk(g,n){put(g,n,'palm',6,6,1,C.pink,C.pink);put(g,n,'house',5,21,1,C.sun,C.deep);put(g,n,'city',5,35,1,C.rose,C.white);put(g,n,'bed',6,54,1,C.white,C.sun);edge(g,C.sun,C.white)},
+  over(x,c){x.fillStyle='#fff';x.font=`700 ${c*4.1}px "Anek Latin",sans-serif`;x.textBaseline='middle';['Land and plots','Houses and villas','Shops and offices','Hotels and stays'].forEach((t,i)=>x.fillText(t,c*24,c*(13+i*15)))}},
+ticket:{cols:27,bg:C.sun,base:'#c98a00',mk(g,n){put(g,n,'ticket',5,8,1,C.red,C.white);edge(g,C.red,C.deep)}},
+cal:{cols:27,bg:C.pea,base:C.peaD,mk(g,n){put(g,n,'cal',7,8,1,C.sun,C.white);for(const x of[11,12])g[14][x]=C.red;edge(g,C.pink,C.white)}},
+chat:{cols:27,bg:C.rose,base:'#b73a60',mk(g,n){put(g,n,'chat',7,9,1,C.deep,C.sun);edge(g,C.white,C.deep)}},
+car:{cols:60,bg:C.sun,base:'#c98a00',mk(g){put(g,60,'car',13,3,2,C.red,C.white)}},
+house:{cols:60,bg:C.pink,base:'#d98499',mk(g){put(g,60,'house',15,0,2,C.pea,C.sun)}},
+peak:{cols:60,bg:C.pea,base:C.peaD,mk(g){put(g,60,'peak',11,4,2,C.pink,C.white)}}};
+/* Each cloth is painted once off screen, then revealed row by row on scroll */
+const P=new Map(),dpr=()=>Math.min(devicePixelRatio||1,2);
+const bake=(key,w,h)=>{const p=cloths[key],o=document.createElement('canvas'),d=dpr();o.width=w*d;o.height=h*d;const x=o.getContext('2d');x.scale(d,d);
+  const n=key==='nh'&&w<h*2?60:p.cols,c=w/n,g=grid(n,Math.ceil(h/c),p.bg);p.mk(g,n);g.forEach((_,j)=>weft(x,g,j,c,p.base));p.over?.(x,c);return{o,c}};
+const show=q=>{const{cv,x,w,h,front,back}=q,d=dpr(),c=front.c;x.clearRect(0,0,w,h);
+  if(q.f>0){const s=c*4,nx=Math.ceil(w/s),ny=Math.ceil(h/s);
+    for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const t=Math.min(1,Math.max(0,q.f*2-(i/nx+j/ny)/2)),k=Math.abs(1-2*t),X=i*s,Y=j*s,ww=Math.min(s,w-X),hh=Math.min(s,h-Y);
+      if(k>.02)x.drawImage((t<.5?front:back).o,X*d,Y*d,ww*d,hh*d,X+ww*(1-k)/2,Y,ww*k+.5,hh+.5)}return}
+  const y=Math.min(h,Math.round(h*q.p/c)*c);
+  if(y<h){const base=cloths[cv.dataset.cloth];x.fillStyle=base.base;x.fillRect(0,0,w,h);x.lineWidth=Math.max(1,c*.22);for(let i=0;i*c<w;i++){x.strokeStyle=(i>>2)%5===4?C.sun:C.pink;x.beginPath();x.moveTo(i*c+c/2,y);x.lineTo(i*c+c/2,h);x.stroke()}}
+  if(y>0)x.drawImage(front.o,0,0,w*d,y*d,0,0,w,y);
+  if(y>0&&y<h){x.fillStyle=C.sun;x.fillRect(0,y-1,w,Math.max(3,c*.5))}};
+const paint=cv=>{const[x,w,h]=size(cv);if(!w)return;const k=cv.dataset.cloth,old=P.get(cv),q={cv,x,w,h,p:still||cv.dataset.full?1:old?.p||0,f:old?.f||0,front:bake(k,w,h)};if(k==='homi')q.back=bake('homiBack',w,h);P.set(cv,q);reach(q);show(q)};
+const reach=q=>{const b=q.cv.getBoundingClientRect(),v=innerHeight,p=Math.min(1,Math.max(0,(v*.94-b.top)/(Math.min(q.h,v)*.8+v*.12)));if(p>q.p){q.p=p;return true}};
+const clothRO=new ResizeObserver(es=>es.forEach(e=>e.target.isConnected?paint(e.target):P.delete(e.target)));
+document.querySelectorAll('[data-cloth]').forEach(c=>clothRO.observe(c));
+
+/* Turn the Homi cloth over, a patch of stitches at a time */
+let flipTo=0,flipping=0;
+const turn=()=>{flipTo=1-flipTo;$('turn').textContent=flipTo?'Turn it back':'Turn the cloth over';$('homi').setAttribute('aria-label',flipTo?'Back of the cloth, listing what Homi covers: land and plots, houses and villas, shops and offices, hotels and stays':'Woven panel of a phone showing a house, between palm trees');
+  if(still){const q=P.get($('homi'));q.f=flipTo;return show(q)}
+  if(!flipping){let was=performance.now();const go=t=>{const q=P.get($('homi'));q.p=1;const s=Math.max(0,t-was)/900;was=t;q.f=flipTo?Math.min(1,q.f+s):Math.max(0,q.f-s);show(q);flipping=q.f===flipTo?0:requestAnimationFrame(go)};flipping=requestAnimationFrame(go)}};
+$('turn').addEventListener('click',turn);$('homi').addEventListener('click',turn);
+
+/* One yarn runs from the loom to the WhatsApp button, re-dyed to suit each band */
+let Y=null;
+const layYarn=()=>{const W=document.documentElement.clientWidth,top=e=>e.getBoundingClientRect().top+scrollY,secs=[...document.querySelectorAll('.band')],H=top(document.querySelector('footer')),svg=$('yarn');
+  svg.setAttribute('width',W);svg.setAttribute('height',H);
+  const pad=parseFloat(getComputedStyle(secs[0]).paddingTop),g=Math.max(8,Math.min(W*.025,36)),y0=top(secs[0]),f=$('ask').getBoundingClientRect(),b=$('wa').getBoundingClientRect();
+  let x=g,d=`M${x} ${y0}`;
+  secs.forEach((e,i)=>{const t=top(e),end=i===secs.length-1,to=end?Math.max(8,f.left-16):i%2?g:W-g,a=t+pad*.12,z=t+pad*.72;d+=`L${x} ${a}C${x} ${z},${to} ${a},${to} ${z}`;x=to});
+  const by=b.top+scrollY+b.height/2;d+=`L${x} ${by-12}Q${x} ${by} ${f.left+2} ${by}`;
+  const p=$('strand');p.setAttribute('d',d);
+  const dye=$('dye');dye.setAttribute('y2',H);dye.innerHTML=secs.map(e=>{const c=e.matches('.serv,.contact')?'#ffc42e':e.matches('.homi')?'#ab0f3a':'var(--y)',o=top(e)/H,u=Math.min(1,(top(e)+e.offsetHeight)/H);return`<stop offset="${o}" style="stop-color:${c}"/><stop offset="${u}" style="stop-color:${c}"/>`}).join('');
+  const len=p.getTotalLength(),pts=[];for(let i=0;i<=500;i++){const q=p.getPointAtLength(len*i/500);pts.push([q.x,q.y])}
+  Y={len,pts,W};p.style.strokeDasharray=len;pull()};
+const pull=()=>{if(!Y)return;const v=innerHeight,max=Math.max(1,document.documentElement.scrollHeight-v),aim=scrollY+v*(.68+.32*Math.min(1,scrollY/max)**6);
+  let i=0;while(i<500&&Y.pts[i+1][1]<=aim)i++;
+  const A=Y.pts[i],B=Y.pts[Math.min(500,i+1)],k=i<500?Math.min(1,Math.max(0,(aim-A[1])/((B[1]-A[1])||1))):0,at=still?1:(i+k)/500;
+  $('strand').style.strokeDashoffset=Y.len*(1-at);
+  const C0=Y.pts[Math.max(0,i-1)],ang=Math.atan2(B[1]-C0[1],B[0]-C0[0])*57.3,b=$('boat');b.style.display=still||at<=0||at>=1?'none':'';b.setAttribute('transform',`translate(${A[0]+(B[0]-A[0])*k} ${A[1]+(B[1]-A[1])*k}) rotate(${ang}) scale(${Y.W<700?.6:1})`)};
+const yarnRO=new ResizeObserver(layYarn);yarnRO.observe(document.body);
+let tick=0;addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(()=>{tick=0;pull();P.forEach(q=>{if(reach(q)&&!q.f)show(q)})})},{passive:true});
+document.fonts?.ready.then(()=>{const c=$('homi');if(P.has(c))paint(c)});
+
+/* Hero loom */
+const loom=$('loom');let L=null,raf=0,woven=still?1:.45,last=0;
+const setup=()=>{const[x,w,h]=size(loom);if(!w)return;const c=w<600?5:w<1000?7:9,n=Math.ceil(w/c),rows=Math.floor(h*.7/c),g=grid(n,rows,C.pea);
+  let at=Math.round(n*.03);const seq=[['phone',C.sun,C.white],['palm',C.pink,C.pink],['dhow',C.rose,C.white],['peak',C.pink,C.white],['car',C.sun,C.deep],['house',C.white,C.red]];
+  for(let i=0;at<n;i++){const[m,a,b]=seq[i%6],H=M[m].length*2;put(g,n,m,at,rows-6-H,2,a,b);at+=M[m][0].length*2+5}
+  edge(g,C.sun,C.white);
+  const off=document.createElement('canvas'),d=Math.min(devicePixelRatio||1,2);off.width=w*d;off.height=rows*c*d;const o=off.getContext('2d');o.scale(d,d);g.forEach((_,j)=>weft(o,g,j,c,C.peaD));
+  L={x,w,h,c,n,rows,off,amp:new Float32Array(n+1)}};
+const draw=t=>{raf=0;if(!L)return;const{x,w,h,c,n,rows,off,amp}=L,dt=Math.min(50,t-last||16);last=t;
+  if(woven<1)woven=Math.min(1,woven+dt/2600);
+  const done=Math.round(rows*woven),fell=h-done*c,beam=16;let live=woven<1;
+  x.clearRect(0,0,w,h);
+  const cols=[C.pink,C.pink,C.white,C.pink,C.sun];
+  x.lineWidth=Math.max(1.2,c*.24);
+  for(let i=0;i<=n;i++){const X=i*c+c/2,a=amp[i]*Math.cos(t/38);if(Math.abs(amp[i])>.3){amp[i]*=.95;live=true}else amp[i]=0;
+    x.strokeStyle=cols[(i>>2)%5];x.beginPath();x.moveTo(X,beam);x.quadraticCurveTo(X+a,(beam+fell)/2,X,fell+2);x.stroke()}
+  const k=off.height/(rows*c);x.drawImage(off,0,(rows-done)*c*k,off.width,done*c*k,0,fell,w,done*c);
+  x.fillStyle=C.deep;x.fillRect(0,0,w,beam);x.fillStyle='#ffffff30';x.fillRect(0,2,w,3);
+  const hy=beam+(fell-beam)*.38;x.fillStyle='#2b061466';x.fillRect(0,hy+9,w,4);x.fillStyle=C.sun;x.fillRect(0,hy,w,9);x.fillStyle='#ffffff77';x.fillRect(0,hy+1,w,2);
+  const s=Math.max(74,c*13),p=woven<1?Math.abs(((woven*9)%2)-1):.7,sx=p*(w-s*1.3)+s*.15,sy=fell-s*.13;
+  x.strokeStyle=C.sun;x.lineWidth=3;x.beginPath();x.moveTo(0,fell-1);x.lineTo(sx+s*.2,sy);x.stroke();
+  const hull=(col,q)=>{x.fillStyle=col;x.beginPath();x.moveTo(sx,sy+q);x.quadraticCurveTo(sx+s/2,sy-s*.17+q,sx+s,sy+q);x.quadraticCurveTo(sx+s/2,sy+s*.17+q,sx,sy+q);x.fill()};
+  hull('#2b061466',5);hull(C.white,0);x.fillStyle=C.deep;x.beginPath();x.ellipse(sx+s/2,sy,s*.24,s*.045,0,0,7);x.fill();x.fillStyle=C.sun;x.fillRect(sx+s*.34,sy-s*.025,s*.32,s*.05);
+  if(live)kick()};
+const kick=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+let px=null;
+loom.addEventListener('pointermove',e=>{if(still||!L)return;const X=e.offsetX;if(px!==null){const a=Math.min(px,X),b=Math.max(px,X);for(let i=Math.max(0,Math.floor(a/L.c));i<=Math.min(L.n,b/L.c);i++)L.amp[i]=Math.min(14,5+Math.abs(X-px)*.6)}px=X;kick()});
+loom.addEventListener('pointerleave',()=>px=null);
+const loomRO=new ResizeObserver(()=>{setup();if(L)draw(performance.now())});loomRO.observe(loom);
+
+/* Footer hem with fringe */
+const hem=$('hem'),hemRO=new ResizeObserver(()=>{const[x,w]=size(hem),c=8,n=Math.ceil(w/c),g=grid(n,6,C.pea);stripe(g,1,C.sun);stripe(g,2,C.white,1);stripe(g,3,C.sun);g.forEach((_,j)=>weft(x,g,j,c,C.peaD));for(let i=0;i<n;i+=2){x.strokeStyle=i%6?C.pink:C.sun;x.lineWidth=2;x.beginPath();x.moveTo(i*c+4,48);x.quadraticCurveTo(i*c+(i%4?8:0),60,i*c+4,72+(i%3)*3);x.stroke()}});hemRO.observe(hem);
+
+/* State kept across page updates */
+let S={order:['head','pic','btn'],text:'Your next car',pic:0,need:0,des:0,base:0};
+const pics=['car','house','peak'],names={head:'headline',pic:'image',btn:'button'};
+const blocks=f=>{const u=$('blocks');u.innerHTML=S.order.map((k,i)=>`<li><div>${k==='head'?'<input id="headline" aria-label="Headline text" maxlength="60">':k==='pic'?`<canvas data-full="1" data-cloth="${pics[S.pic]}" role="img" aria-label="Sample image"></canvas><button type="button" id="swap">Replace image</button>`:'<span class="fake">Get a quote</span>'}</div><div class="mv"><button type="button" id="up-${k}" data-i="${i}" data-d="-1" aria-label="Move ${names[k]} up" ${i?'':'disabled'}>Up</button><button type="button" id="dn-${k}" data-i="${i}" data-d="1" aria-label="Move ${names[k]} down" ${i<2?'':'disabled'}>Down</button></div></li>`).join('');
+  $('headline').value=S.text;clothRO.observe(u.querySelector('canvas'));if(f){const e=$(f);(e.disabled?e.parentNode.querySelector('button:not(:disabled)'):e).focus()}};
+$('blocks').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='swap')S.pic=(S.pic+1)%3;else{const i=+b.dataset.i,j=i+ +b.dataset.d;[S.order[i],S.order[j]]=[S.order[j],S.order[i]]}blocks(b.id)});
+$('blocks').addEventListener('input',e=>S.text=e.target.value);
+
+const needs=[['Mobile app','a mobile app'],['Website','a website'],['App and website','a mobile app and a website'],['Backend or API','a backend or API']];
+const des=[['Ready','The design is ready.'],['In progress','The design is in progress.'],['Not started',"I don't have a design yet."]];
+const bases=[['Something new',"It's for something new."],['An existing product',"It's for an existing product."]];
+const opts=(id,a,k)=>$(id).innerHTML=a.map((o,i)=>`<label><input type="radio" id="${k}-${i}" name="${k}" value="${i}" ${S[k]===i?'checked':''}>${o[0]}</label>`).join('');
+const msg=()=>{const api=S.need===3;$('designs').parentNode.hidden=api;$('bases').parentNode.hidden=!api;const t=`Hi Jamsheed, I need ${needs[S.need][1]}. ${api?bases[S.base][1]:des[S.des][1]} Can we talk about it?`;$('msg').textContent=t;$('wa').href='https://wa.me/917736285468?text='+encodeURIComponent(t);$('say').textContent='';return t};
+$('ask').addEventListener('change',e=>{S[e.target.name]=+e.target.value;msg()});
+$('ask').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('say').textContent='Message copied.'}catch{$('say').textContent='Copying is blocked here. Select the message above and copy it.'}});
+const start=d=>{if(d&&d.order)S={...S,...d};blocks();opts('needs',needs,'need');opts('designs',des,'des');opts('bases',bases,'base');msg()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
